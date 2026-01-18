@@ -1,0 +1,29 @@
+<svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="600" height="300" fill="#f8f9fa"/>
+
+  <!-- Skill Seekers 主体 -->
+  <rect x="50" y="100" width="180" height="100" rx="10" fill="#4a90e2" stroke="#2c5aa0" stroke-width="2"/>
+  <text x="140" y="140" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Skill Seekers</text>
+  <text x="140" y="165" text-anchor="middle" fill="white" font-size="12">(MCP Server)</text>
+
+  <!-- 自举箭头 -->
+  <path d="M 230 120 Q 300 50, 370 120" fill="none" stroke="#e74c3c" stroke-width="3" marker-end="url(#arrowred)"/>
+  <text x="300" y="85" text-anchor="middle" fill="#e74c3c" font-size="14" font-weight="bold">bootstrap_skill.sh</text>
+
+  <!-- 生成的 Skill -->
+  <rect x="370" y="100" width="180" height="100" rx="10" fill="#2ecc71" stroke="#27ae60" stroke-width="2"/>
+  <text x="460" y="140" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Skill Seekers</text>
+  <text x="460" y="165" text-anchor="middle" fill="white" font-size="12">(Skill)</text>
+
+  <!-- 箭头定义 -->
+  <defs>
+    <marker id="arrowred" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e74c3c"/>
+    </marker>
+  </defs>
+
+  <!-- 标签 -->
+  <text x="140" y="230" text-anchor="middle" fill="#555" font-size="13">重型工具(~50KB xN)</text>
+  <text x="460" y="230" text-anchor="middle" fill="#555" font-size="13">轻量能力包(~10KB)</text>
+</svg>
